@@ -27,7 +27,7 @@ jobs:
       - name: Setup Android SDK & NDK
         uses: android-actions/setup-android@v3
         with:
-          packages: "platforms;android-37 build-tools;37.0.0 ndk;27.2.12479018"
+          packages: "platforms;android-37.0 build-tools;37.0.0 ndk;27.2.12479018"
 
       - name: Setup Rust Toolchain & cargo-ndk
         uses: dtolnay/rust-toolchain@stable
