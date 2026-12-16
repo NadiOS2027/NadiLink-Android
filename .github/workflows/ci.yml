@@ -35,12 +35,12 @@ jobs:
           targets: aarch64-linux-android
 
       - name: Install cargo-ndk
-        uses: taiki-e/install-action@cargo-ndk
+        run: cargo install --locked cargo-ndk
 
       - name: Run Rust Workspace Tests & Build JNI + APK + KSU Module
-        env:
-          ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/27.2.12479018
         run: |
+          SDK_ROOT="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          export ANDROID_NDK_HOME="$SDK_ROOT/ndk/27.2.12479018"
           ./scripts/build-apk.sh
           (
             cd android
