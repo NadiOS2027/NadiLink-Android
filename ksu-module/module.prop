@@ -1,0 +1,6 @@
+id=nadi_link_companion
+name=Link to Nadi OS (System Companion)
+version=v2.0.0
+versionCode=200
+author=Nadi OS
+description=Systemizes Link to Nadi OS into /system/priv-app with power-save sysconfig exemptions and a boot-safe watchdog daemon.

@@ -1,0 +1,26 @@
+# Rust
+/rust/target/
+**/*.rs.bk
+
+# Gradle / Android
+/.gradle/
+/android/.gradle/
+/android/build/
+/android/*/build/
+/android/.idea/
+/android/local.properties
+*.iml
+*.apk
+*.aab
+*.ap_
+/android/app/src/main/jniLibs/
+
+# KernelSU build output & signing keys
+/ksu-module/dist/
+*.zip
+*.jks
+*.keystore
+
+# Misc
+.DS_Store
+result*

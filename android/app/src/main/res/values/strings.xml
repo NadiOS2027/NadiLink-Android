@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Link to Nadi OS</string>
+    <string name="xposed_description">Link to Nadi OS · Optional ColorOS OShare LAN relay (no SystemUI hooks)</string>
+    <string name="share_target_label">Send to Nadi OS</string>
+    <string name="tile_push_clipboard">Send Clipboard</string>
+    <string name="tile_pull_clipboard">Pull Clipboard</string>
+    <string name="notification_service_channel">Link Service</string>
+    <string name="notification_events_channel">Transfers &amp; Pairing</string>
+    <string name="notification_fluid_channel">Live Status</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">连接到 Nadi OS</string>
+    <string name="xposed_description">连接到 Nadi OS · 可选 ColorOS OPPO 互传局域网增强模块（不含 SystemUI 手势钩子）</string>
+    <string name="share_target_label">发送到 Nadi OS</string>
+    <string name="tile_push_clipboard">推送剪贴板</string>
+    <string name="tile_pull_clipboard">拉取剪贴板</string>
+    <string name="notification_service_channel">互联后台服务</string>
+    <string name="notification_events_channel">文件传输与配对</string>
+    <string name="notification_fluid_channel">实时状态</string>
+</resources>
