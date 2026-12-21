@@ -2,6 +2,9 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+if [ -f "$ROOT_DIR/VERSION" ]; then
+  export NADI_UNIFIED_VERSION="$(tr -d '[:space:]' < "$ROOT_DIR/VERSION")"
+fi
 RUST_DIR="$ROOT_DIR/rust"
 ANDROID_DIR="$ROOT_DIR/android"
 JNILIBS_DIR="$ANDROID_DIR/app/src/main/jniLibs"
